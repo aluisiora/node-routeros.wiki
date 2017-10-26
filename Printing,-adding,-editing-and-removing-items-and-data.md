@@ -1,7 +1,7 @@
 # The CRUD
 When printing, adding, editing or removing data, you will use the `write()` function:
 
-## write(parameters [, ...moreParameters]): Promise
+## RouterOSAPI#write(parameters [, ...moreParameters]): Promise
 * `parameters` &lt;string|Array&gt; - the data you want to send to the router.
 * `moreParameters` &lt;string|Array&gt; - convenient way to add more parameters to the data to send.
 
