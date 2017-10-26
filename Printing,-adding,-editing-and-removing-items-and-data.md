@@ -136,4 +136,4 @@ conn.write([
 });
 ```
 
-Next: [Streaming data, pausing, resuming and stopping]()
+Next: [Streaming data, pausing, resuming and stopping](https://github.com/aluisiora/node-routeros/wiki/Streaming-data,-pausing,-resuming-and-stopping)
