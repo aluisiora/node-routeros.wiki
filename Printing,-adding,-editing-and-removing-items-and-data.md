@@ -3,7 +3,7 @@ When printing, adding, editing or removing data, you will use the `write()` func
 
 ## write(parameters [, ...moreParameters]): Promise
 * `parameters` &lt;string|Array&gt; - the data you want to send to the router.
-* `moreParameters` &lt;string|Array&lt; - convenient way to add more parameters to the data to send.
+* `moreParameters` &lt;string|Array&gt; - convenient way to add more parameters to the data to send.
 
 # Printing data
 You can print data doing the following:
