@@ -72,7 +72,7 @@ conn.write([
     console.log(data[0].ret); // Should be something like *A6
 }).catch((err) => {
     // Got error trying to add the address
-    // If you get an error it will throw an Error object, with a message parameter
+    // If you get an error it will throw an Error object, with a message property
     console.log(err.message);
 });
 ```
@@ -86,11 +86,10 @@ conn.write([
     "=address=192.168.88.20",
     "=.id=*A6" // or, if you know the number: "=numbers=2"
 ]).then((data) => {
-    // Added the address
-    console.log(data[0].ret); // Should be something like *A6
+    // Edited the address
 }).catch((err) => {
-    // Got error trying to add the address
-    // If you get an error it will throw an Error object, with a message parameter
+    // Got error trying to edit the address
+    // If you get an error it will throw an Error object, with a message property
     console.log(err.message);
 });
 
@@ -100,9 +99,41 @@ conn.write([
     "=enabled=yes"
 ]).then((data) => {
     // Enabled snmp
-    console.log(data); // Data is length 0
 }).catch((err) => {
     // Got error trying to edit the snmp
     console.log(err.message);
 });
 ```
+## Unset
+To unset a value:
+```javascript
+// Editing an item from a list of items
+conn.write([
+    "/ip/firewall/filter/unset",
+    "=value-name=out-interface",
+    "=.id=*D0" // or, if you know the number: "=numbers=6"
+]).then((data) => {
+    // Unset the out-interface
+}).catch((err) => {
+    // Got error trying to unset the out-interface
+    // If you get an error it will throw an Error object, with a message property
+    console.log(err.message);
+});
+```
+# Removing
+Removing goes the same way as editing:
+```javascript
+// Editing an item from a list of items
+conn.write([
+    "/ip/address/remove",
+    "=.id=*A6" // or, if you know the number: "=numbers=5"
+]).then((data) => {
+    // Removed the address
+}).catch((err) => {
+    // Got error trying to remove the address
+    // If you get an error it will throw an Error object, with a message property
+    console.log(err.message);
+});
+```
+
+Next: [Streaming data, pausing, resuming and stopping]()
