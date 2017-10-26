@@ -39,7 +39,7 @@ conn.connect().then(() => {
 ```
 The `stream()` function doesn't return a `Promise`, instead it will return a `Stream` object which we'll talk about in a moment.
 
-**WARNING**: Even though it is possible to use commands like "/ip/address/print" using the `stream()` function, you should keep it organized using the `write()` function instead and use the `stream()` function only to those commands that you expect continuous flow of data. The Stream class uses the same `.tag` to pause and resume the stream, but a diferent `.tag` to stop it, while the `write()` function uses a different `.tag` each time you write something over the socket.
+**WARNING**: Even though it is possible to use commands like "/ip/address/print" using the `stream()` function, you should keep it organized using the `write()` function instead and use the `stream()` function only to those commands that you expect continuous flow of data. The Stream class uses the same `.tag` to pause and resume the stream, but a different `.tag` to stop it, while the `write()` function uses a different `.tag` each time you write something over the socket.
 <br>Trivia: If you are familiar with the concept of "Channels" from mikronode, each channel is associated to a `.tag` value and the routerboard respond to these tags, so you know where to send the data received. With Node RouterOS, each time you write something over the socket, a channel is generated on the fly, allowing to execute multiple commands at once.
 
 # Pausing a stream
@@ -121,7 +121,7 @@ Resume a paused stream. Returns a `Promise` after the stream is resumed.
 ## Stream#stop(): Promise
 Stop a stream, nothing else can be done with the object after that. Return a `Promise` after the stream is closed.
 
-# Stream#close(): Promise
+## Stream#close(): Promise
 Alias for `stop()`.
 
 Next: [Tips and search parameters]()
