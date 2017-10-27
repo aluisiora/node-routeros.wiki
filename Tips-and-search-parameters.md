@@ -224,5 +224,3 @@ conn.write("/interface/print", [
     "?-comment=" // If you wanna check if it's empty
 ]);
 ```
-
-Next: [Forking and using the source code]()
