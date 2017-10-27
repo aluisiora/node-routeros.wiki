@@ -119,15 +119,15 @@ conn.write("/interface/ethernet/print", "=.proplist=name,mac-address").then((dat
 You can skip this if you are familiar with [queries described over the wiki](https://wiki.mikrotik.com/wiki/Manual:API#Queries).<br>
 I'll be mostly using the examples shown in the wiki and in [this forum post](https://forum.mikrotik.com/viewtopic.php?f=2&t=72298).
 
-When are querying, we start the statement with a `?` instead of an `=`.
-Let's take this example, we want all ethernet interfaces that are ethernet:
+When we are querying, we start the statement with a `?` instead of an `=`.
+Let's take this example, we want all ethernet interfaces that are `type=ether`:
 ```javascript
 conn.write("/interface/print", [
     "?type=ether"
 ]);
 ```
 You can filter multiple parameters if you want, for example, if the
-interface is ethernet and is running:
+interface is ether and is running:
 ```javascript
 conn.write("/interface/print", [
     "?type=bridge",
@@ -135,8 +135,8 @@ conn.write("/interface/print", [
 ]);
 ```
 ## Operator
-If you and to use operators like `AND`, `OR`, `NOT` and etc, we need to use the
-operator `#`. It goes after the statement:
+If you need to use operators like `AND`, `OR`, `NOT` and etc, you then use the
+`#` operator. It goes right after or at the end of the parameters:
 ```javascript
 conn.write("/interface/print", [
     "?type=bridge",
@@ -175,7 +175,7 @@ conn.write("/interface/print", [
     "?#!" // This would translate to something like "if (type != 'vlan')"
 ]);
 ```
-In case we want to negate multiple statements:
+In case we want to negate multiple parameters:
 ```javascript
 conn.write("/interface/print", [
     "?type=vlan",
@@ -203,7 +203,7 @@ conn.write("/interface/print", [
 ]);
 ```
 ### Higher, lower, empty
-The `>` and `<` operators are kinda obvious to guess, and the `-` operator check
+The `>` and `<` operators are kinda obvious to guess, and the `-` operator checks
 if it's empty or doesn't exists, let's take this example:
 ```javascript
 conn.write("/interface/print", [
