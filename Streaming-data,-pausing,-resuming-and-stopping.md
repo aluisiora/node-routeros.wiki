@@ -124,4 +124,4 @@ Stop a stream, nothing else can be done with the object after that. Return a `Pr
 ## Stream#close(): Promise
 Alias for `stop()`.
 
-Next: [Tips and search parameters]()
+Next: [Tips and search parameters](https://github.com/aluisiora/node-routeros/wiki/Tips-and-search-parameters)
