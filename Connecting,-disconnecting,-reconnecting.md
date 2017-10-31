@@ -79,4 +79,4 @@ connect();
 
 You can also reconnect if you closed the connection manually.
 
-Next: [Printing, adding, editing and removing items and data](Printing,-adding,-editing-and-removing-items-and-data)
+Next: [Printing, adding, editing and removing items and data](https://github.com/aluisiora/node-routeros/wiki/Printing,-adding,-editing-and-removing-items-and-data)
