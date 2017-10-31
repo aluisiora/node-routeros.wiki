@@ -5,8 +5,8 @@ The API was written in TypeScript and can be used directly on your TypeScript pr
 
 # Contents
 
- * [Installing and getting started](https://github.com/aluisiora/node-routeros/wiki/Installing-and-getting-started)
- * [Connecting, disconnecting, reconnecting](https://github.com/aluisiora/node-routeros/wiki/Connecting,-disconnecting,-reconnecting)
- * [Printing, adding, editing and removing items and data](https://github.com/aluisiora/node-routeros/wiki/Printing,-adding,-editing-and-removing-items-and-data)
- * [Streaming data, pausing, resuming and stopping](https://github.com/aluisiora/node-routeros/wiki/Streaming-data,-pausing,-resuming-and-stopping)
- * [Tips and search parameters](https://github.com/aluisiora/node-routeros/wiki/Tips-and-search-parameters)
+ * [Installing and getting started](Installing-and-getting-started)
+ * [Connecting, disconnecting, reconnecting](Connecting,-disconnecting,-reconnecting)
+ * [Printing, adding, editing and removing items and data](Printing,-adding,-editing-and-removing-items-and-data)
+ * [Streaming data, pausing, resuming and stopping](Streaming-data,-pausing,-resuming-and-stopping)
+ * [Tips and search parameters](Tips-and-search-parameters)
