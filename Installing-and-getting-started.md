@@ -50,4 +50,4 @@ const connection = new RouterOSAPI({
 connection.connect();
 ```
 
-Next: [Connecting, disconnecting, reconnecting](https://github.com/aluisiora/node-routeros/wiki/Connecting,-disconnecting,-reconnecting)
+Next: [Connecting, disconnecting, reconnecting](Connecting,-disconnecting,-reconnecting)
