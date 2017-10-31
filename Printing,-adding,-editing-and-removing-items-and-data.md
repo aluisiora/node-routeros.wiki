@@ -56,7 +56,7 @@ conn.write("/ip/address/print", [
     // Got error trying to print the addresses
 });
 ```
-**WARNING:** You should not use a `listen` command here, nor a print command with an `interval` or any other command which keeps pulling data (/tool/torch for example), for that, go to the [streaming section](https://github.com/aluisiora/node-routeros/wiki/Streaming-data,-pausing,-resuming-and-stopping).
+**WARNING:** You should not use a `listen` command here, nor a print command with an `interval` or any other command which keeps pulling data (/tool/torch for example), for that, go to the [streaming section](Streaming-data,-pausing,-resuming-and-stopping).
 
 Note that, like the [mikrotik wiki states](https://wiki.mikrotik.com/wiki/Manual:API#Command_description), you can use either `print` or `getall`, they do the same thing. You can find other ways of quering on the [mikrotik wiki here](https://wiki.mikrotik.com/wiki/Manual:API#Queries).
 
@@ -136,4 +136,4 @@ conn.write([
 });
 ```
 
-Next: [Streaming data, pausing, resuming and stopping](https://github.com/aluisiora/node-routeros/wiki/Streaming-data,-pausing,-resuming-and-stopping)
+Next: [Streaming data, pausing, resuming and stopping](Streaming-data,-pausing,-resuming-and-stopping)
