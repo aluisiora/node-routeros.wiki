@@ -163,7 +163,7 @@ interface that is `type=vlan` or is `type=bridge`:
 conn.write("/interface/print", [
     "?type=vlan",
     "?type=bridge",
-    "?#|" // This would translate to something like "if (type == 'ether' || type == 'bridge')"
+    "?#|" // This would translate to something like "if (type == 'vlan' || type == 'bridge')"
 ]);
 ```
 ### NOT
@@ -181,7 +181,7 @@ conn.write("/interface/print", [
     "?type=vlan",
     "?#!"
     "?type=bridge",
-    "?#!" // This would translate to something like "if (type != 'ether' && type != 'bridge')"
+    "?#!" // This would translate to something like "if (type != 'vlan' && type != 'bridge')"
 ]);
 ```
 Or if we want one or the other:
@@ -191,7 +191,7 @@ conn.write("/interface/print", [
     "?#!",
     "?type=bridge",
     "?#!",
-    "?#|" // This would translate to something like "if (type != 'ether' || type != 'bridge')"
+    "?#|" // This would translate to something like "if (type != 'vlan' || type != 'bridge')"
 ]);
 ```
 We can shorten it like:
@@ -199,7 +199,7 @@ We can shorten it like:
 conn.write("/interface/print", [
     "?type=vlan",
     "?type=bridge",
-    "?#|!" // This would translate to something like "if (!(type == 'ether' || type == 'bridge'))"
+    "?#|!" // This would translate to something like "if (!(type == 'vlan' || type == 'bridge'))"
 ]);
 ```
 ### Higher, lower, empty
