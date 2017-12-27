@@ -101,4 +101,12 @@ conn.setOptions({
 ```
 Note that if you use the `setOptions()` function, you need to provide all the options you want to set, otherwise it will fallback to the default value.
 
+# Error event after connected
+To get any error after you are already connected, you need to listen to the `error` event:
+```javascript
+conn.on('error', (err) => {
+    console.log(err); // Some error that ocurred when already connected
+});
+```
+
 Next: [Printing, adding, editing and removing items and data](https://github.com/aluisiora/node-routeros/wiki/Printing,-adding,-editing-and-removing-items-and-data)
