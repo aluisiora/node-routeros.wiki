@@ -76,7 +76,29 @@ const connect = function() {
 }
 connect();
 ```
-
 You can also reconnect if you closed the connection manually.
+
+# Changing connection options
+You can change the connection parameters anytime you want, but if you are connected, to you new options to take effect, you might need to reconnect. Example:
+```javascript
+const RouterOSAPI = require("node-routeros").RouterOSAPI;
+const conn = new RouterOSAPI({
+    host: "192.168.88.1",
+    user: "admin"
+});
+
+// You can change using the public attributes like this
+conn.host = "192.168.88.254";
+conn.user = "api";
+conn.password = "pass";
+
+// Or you can set all options at once
+conn.setOptions({
+    host: "192.168.88.254",
+    user: "api",
+    password: "pass"
+});
+```
+Note that if you use the `setOptions()` function, you need to provide all the options you want to set, otherwise it will fallback to the default value.
 
 Next: [Printing, adding, editing and removing items and data](https://github.com/aluisiora/node-routeros/wiki/Printing,-adding,-editing-and-removing-items-and-data)
